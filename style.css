@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding:0;
+    font-family: Arial, Helvetica, sans-serif;
+    border:border-box;
+
+}
+.navbar{
+    height: 66px;
+    background-color: #0f1111;
+    color:white;
+}
+.nav_logo{
+    height: 60px;
+    width: 100px;
+}
+.logo{
+    background-image: url("lg.jpeg");
+    height: 60px;
+    background-size:cover;
+    width: 100%;
+}
+.border{
+    border: 2px solid transparent;
+
+
+}
+.border :hover{
+    border:2px solid transparent;
+}
